@@ -26,7 +26,7 @@ clips.forEach(([ptTitle,enTitle,src,file,zoom,pos],i)=>{
  if(src){
   frame.controls=true;
   frame.playsInline=true;
-  frame.preload="metadata";
+  frame.preload="none"; frame.poster=file+".jpg";
   frame.setAttribute("aria-labelledby",caption.id);
   frame.onplay=()=>document.querySelectorAll(".strip video").forEach(other=>{
    if(other!==frame) other.pause();
@@ -34,6 +34,7 @@ clips.forEach(([ptTitle,enTitle,src,file,zoom,pos],i)=>{
   frame.src=src;
  }else{
   const image=document.createElement("img");
+  image.loading="lazy";
   image.src=file+".jpg";
   image.alt="";
   image.style.cssText="object-position:"+pos+";transform:scale("+zoom+");transform-origin:"+pos;
@@ -41,4 +42,5 @@ clips.forEach(([ptTitle,enTitle,src,file,zoom,pos],i)=>{
  figure.append(frame,caption);
  strips[i<3?0:1].append(figure);
 });
+
 

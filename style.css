@@ -1,4 +1,4 @@
-@font-face{font-family:Allura;src:url(allura.woff2)}
+@font-face{font-family:Allura;font-display:swap;src:url(allura.woff2)}
 *{box-sizing:border-box}
 :root{--wine:#590d25;--paper:#e8d4b2;background:var(--paper);color:#211912;font-family:"Times New Roman",serif}
 body,h1,h2,h3,figure{margin:0}
@@ -90,3 +90,4 @@ figcaption{font-size:12px}
 .hero p{margin:22px 0 8px}
 }
 #contato .contact-photo>img:first-child{object-position:16%}
+

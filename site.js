@@ -1,12 +1,7 @@
-const contactEmail = "";
 const all = selector => [...document.querySelectorAll(selector)];
 const form = document.querySelector('form');
 const output = form.querySelector('output');
 let english=false;
-if(contactEmail){
- form.querySelector('button').textContent='Abrir e-mail ↗';
- form.querySelector('button').dataset.en='Open email ↗';
-}
 all('[data-en]').forEach(el=>el.dataset.pt=el.textContent);
 all('[data-label]').forEach(el=>el.dataset.original=el.getAttribute('aria-label'));
 function language(lang){
@@ -22,10 +17,11 @@ all('header button').forEach(el=>el.onclick=()=>language(el.id));
 language('pt');
 form.onsubmit=async event=>{
  event.preventDefault();
- const brief=all('label').map(label=>label.querySelector('span').textContent+': '+label.lastElementChild.value).join('\n');
- if(contactEmail){
- location.href='mailto:'+contactEmail+'?subject=Fashion%20UGC&body='+encodeURIComponent(brief);
- return;
+ const brief=all('form label').filter(label=>label.lastElementChild.value.trim()).map(label=>label.querySelector('span').textContent+': '+label.lastElementChild.value.trim()).join('\n');
+ if(event.submitter?.value!=='copy'){
+  const intro=english?'Hi Lara! Here is my project brief.':'Oi, Lara! Tenho uma proposta de projeto.';
+  window.open(document.querySelector('.social a').href+'?text='+encodeURIComponent(intro+'\n\n'+brief),'_blank','noopener');
+  return;
  }
  try{
  await navigator.clipboard.writeText(brief);
@@ -51,4 +47,3 @@ all('article details a').forEach(link=>link.onclick=()=>{
  if(!field.value.split('\n').includes(title)) field.value+=(field.value?'\n':'')+title+'\n';
  output.textContent='';
 });
-
