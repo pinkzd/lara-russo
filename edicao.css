@@ -1,0 +1,50 @@
+body{background:radial-gradient(ellipse 55% 48vw at 50% 27vw,#851e36,#360d17 55%,transparent)}
+header{margin:0 5%;padding:0;border-bottom:1px solid #dec1a979}
+header .logo{display:flex;align-items:center;gap:18px}
+.logo b{font:2.7vw 'Times New Roman';letter-spacing:-.18em}
+.night{height:51vw}
+.night h1{margin:0;top:1.8vw;text-indent:0;display:flex;justify-content:space-between;font-size:15.6vw;letter-spacing:-.086em;transform:scale(1,1.56);line-height:.85}
+h1 span:last-child{margin-right:.06em}
+.portrait{top:7vw;width:34vw}
+.portrait img{mask-image:linear-gradient(black 78%,transparent 90%)}
+.left{bottom:4vw}
+.left small{display:flex;align-items:center;gap:12px;letter-spacing:.22em;color:#e9a0ab}
+.left small:before{content:'';width:3vw;height:1px;background:currentColor}
+.left p{font:5.5vw/.86 'Times New Roman';letter-spacing:-.07em;text-transform:none;margin:1.4vw 0 2vw}
+.left i{font:7.8vw/.68 Allura;color:#ec9caa;margin-left:6vw}
+.left a{border-radius:0;border:0;border-bottom:1px solid;padding:10px 0;letter-spacing:.12em}
+.peek{position:absolute;right:2%;bottom:1.8vw;width:15vw;text-align:center}
+#openCover{position:relative;width:92%;padding:.45vw;background:var(--paper);transform:rotate(5deg);box-shadow:0 8px 28px #0008;overflow:hidden}
+#openCover img{aspect-ratio:4/5;height:auto}
+#openCover span{position:absolute;bottom:6%;right:7%;color:white;font-size:20px;text-shadow:0 1px 4px black}
+.peek div{margin-top:.7vw;display:flex;align-items:center;justify-content:space-between;font:italic 1.55vw Georgia}
+.peek div button{font:24px Arial;min-height:40px}
+.band{background:#5b1222;display:flex;justify-content:space-between;align-items:center;padding:1.2vw 5%;font:12px Arial;letter-spacing:.14em;text-transform:uppercase;border-block:var(--rule)}
+.band em{font:italic 1.8vw Georgia;letter-spacing:-.03em;text-transform:none}
+.band i{font-size:22px;color:#d88b8d}
+.selected{margin-top:4vw;border:none;background:none}
+.selected div{padding:0 0 2vw}
+.selected div span{font:italic 4vw 'Times New Roman';letter-spacing:-.05em;text-transform:none}
+.selected nav{gap:2vw}
+.selected nav a{padding:1.5vw 0;border:0}
+.selected img{height:30vw}
+@media(max-width:760px){
+.logo b{font-size:32px}
+.night{height:139vw}
+.night h1{top:5vw;transform:scale(1,2.4)}
+.portrait{top:19vw;width:65vw}
+.left{bottom:5vw;background:none}
+.left p{font-size:10vw;margin:3vw 0}
+.left i{font-size:16vw}
+.left a{font-size:9px;padding:10px 0}
+.peek{width:31vw;bottom:1vw;right:1%}
+#openCover{width:78%;padding:3px}
+.peek div{font-size:14px}
+.peek div button{font-size:18px}
+.band{padding:14px 5%;font-size:9px;letter-spacing:.05em}
+.band em{font-size:3.6vw;width:45%;text-align:center}
+.band i{font-size:13px}
+.selected{margin-top:32px}
+.selected div span{font-size:7vw}
+.selected img{height:40vw}
+}
