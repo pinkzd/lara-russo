@@ -48,3 +48,12 @@ h1 span:last-child{margin-right:.06em}
 .selected div span{font-size:7vw}
 .selected img{height:40vw}
 }
+.feature{display:grid;grid-template-columns:min(32vw,380px) 1fr;gap:6vw;align-items:center;text-align:left;margin:4vw auto 6vw;max-width:950px}
+.feature video{width:100%;aspect-ratio:480/816;background:black;border:var(--rule)}
+.feature h3{font-size:clamp(36px,4.5vw,76px);line-height:1;margin-top:20px}
+.feature small{color:#eca3ae}
+#ugc .contact-photo>img{object-position:50% 37%}
+@media(max-width:760px){
+.feature{display:flex;flex-direction:column;gap:24px;margin:36px auto 48px;text-align:center}
+.feature video{max-width:min(80vw,38svh)}
+}

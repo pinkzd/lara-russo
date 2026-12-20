@@ -9,12 +9,6 @@ const clips=[
  ["Argolas","Hoop earrings","","70487cd1",1.8,"24% 25%"],
  ["Batom vermelho","Red lipstick","","63bbcca6",1.55,"50% 48%"]
 ];const strips = document.querySelectorAll(".strip");
-const note = document.querySelector("#note");
-if (clips.every(clip=>clip[2])) note.hidden=true;
-else if (clips.some(clip=>clip[2])) {
- note.textContent="Espaços sem vídeo exibem fotos";
- note.dataset.en="Slots without videos show photos";
-}
 clips.forEach(([ptTitle,enTitle,src,file,zoom,pos],i)=>{
  const figure=document.createElement("figure");
  const caption=document.createElement("figcaption");
@@ -28,7 +22,7 @@ clips.forEach(([ptTitle,enTitle,src,file,zoom,pos],i)=>{
   frame.playsInline=true;
   frame.preload="none"; frame.poster=file+".jpg";
   frame.setAttribute("aria-labelledby",caption.id);
-  frame.onplay=()=>document.querySelectorAll(".strip video").forEach(other=>{
+  frame.onplay=()=>document.querySelectorAll("video").forEach(other=>{
    if(other!==frame) other.pause();
   });
   frame.src=src;
@@ -42,5 +36,3 @@ clips.forEach(([ptTitle,enTitle,src,file,zoom,pos],i)=>{
  figure.append(frame,caption);
  strips[i<3?0:1].append(figure);
 });
-
-
