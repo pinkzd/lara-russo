@@ -1,13 +1,23 @@
-let page=0;
-const features=[4,2,5,0,3,1];
-const names=['Beauty','Makeup','Styling','Denim','Portrait','Animal print'];
-function flip(step){
- page=(page+step+features.length)%features.length;
- const image=one('#openCover img');
- image.src=gallery[features[page]].src;
- one('#story').textContent=names[page];
- if(motion.matches)image.animate([{opacity:.4,transform:'translateX('+step*12+'%)'},{opacity:1,transform:'none'}],{duration:320});
+const screenPhotos=['capa.png','Lara-14-nude.webp','flash.webp','Lara-12.webp'];
+let photoIndex=0;
+one('.lcd').onclick=()=>{
+ photoIndex=(photoIndex+1)%screenPhotos.length;
+ one('.lcd img').src=screenPhotos[photoIndex];
+};
+one('.dial button').onclick=()=>location.hash='portfolio';
+one('.menu').onclick=()=>contents.showModal();
+one('.play').onclick=()=>{
+ location.hash='portfolio';
+ one('#portfolio video').play().catch(()=>{});
+};
+all('video').forEach(video=>video.addEventListener('play',()=>{
+ all('video').forEach(other=>{if(other!==video)other.pause()});
+}));
+if(!CSS.supports('zoom','calc(100cqw / 810px)')){
+ const fitCamera=()=>{
+  const width=one('.cover-shell').clientWidth;
+  one('.retro').style.zoom=Math.min(1,width/(innerWidth<=720?810:1200));
+ };
+ fitCamera();
+ window.addEventListener('resize',fitCamera);
 }
-one('#back').onclick=()=>flip(-1);
-one('#forward').onclick=()=>flip(1);
-one('#openCover').onclick=()=>showPhoto(features[page]);

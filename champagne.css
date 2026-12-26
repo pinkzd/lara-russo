@@ -1,0 +1,65 @@
+
+.retro{position:relative;width:1200px;height:820px;overflow:hidden;background:repeating-linear-gradient(90deg,var(--a) 0 20px,var(--b) 20px 40px);color:var(--d);text-align:center;isolation:isolate}
+.retro:after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='155' height='155'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.79' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.19;mix-blend-mode:multiply;pointer-events:none}
+.retro .quote{position:absolute;top:95px;width:100%;font:48px/1 Allura}
+.retro em{display:block;font:bold italic 76px/1 Georgia;letter-spacing:-4px;margin-top:7px}
+.retro .quote b{position:relative;font-weight:400;display:inline-block;transform:rotate(-4deg);padding:4px 50px;background:var(--e);clip-path:polygon(1% 0,99% 2%,98% 18%,100% 30%,98% 52%,100% 70%,98% 83%,99% 100%,0 98%,2% 80%,0 62%,2% 45%,0 32%,2% 16%)}
+.retro .pin{position:absolute;left:426px;top:78px;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 30% 24%,white,var(--c) 40%,#33131b);box-shadow:4px 7px 5px #32131a50}
+.retro .camera{position:absolute;left:258px;top:300px;width:684px;height:399px;border-radius:40px 60px 56px 36px;background:linear-gradient(105deg,#fff6,transparent 24%,#0001 70%,#fff3 88%,#0002),radial-gradient(circle,#fff9 4px,transparent 5px) 0 0/34px 34px,var(--c);box-shadow:inset 0 4px 5px #fffe,inset 4px -7px 11px #25061463,inset -10px 0 12px #18000033,0 0 0 3px #fff9,0 0 0 5px #55333355,5px 17px 22px #301e234d;transform:rotate(-2deg)}
+.retro .camera>*{position:absolute}
+.retro .metal,.retro .dial,.retro .button{background:linear-gradient(110deg,#573f35,var(--m) 16%,#fff9eb 32%,var(--m) 48%,#795946 65%,#fff6da 81%,var(--m));box-shadow:0 2px 4px #240b0c99,inset 0 2px 3px white}
+.retro .metal{width:108px;height:19px;right:92px;top:-20px;border-radius:8px 8px 0 0}
+.retro .line{top:81px;left:0;right:0;height:3px;background:#22061644;border-bottom:1px solid #fffa}
+.retro .lcd{left:30px;top:102px;width:383px;height:264px;background:radial-gradient(ellipse at bottom,var(--a),var(--e));border:8px solid #231c1d;border-radius:9px;box-shadow:0 0 0 5px var(--m),0 0 0 8px #fff8,0 3px 12px #000}
+.retro .brand{left:40px;top:17px;font:italic bold 39px Georgia;color:white;text-shadow:1px 2px 2px #34152088}
+.retro .lens{left:349px;top:19px;border-radius:50%;height:47px;width:47px;background:radial-gradient(circle at 32% 24%,#b4c2d3,#1d2027 15%,black 55%,#515660);box-shadow:0 0 0 4px var(--m),0 0 0 6px #fff7}
+.retro .flash{right:84px;top:24px;width:126px;height:31px;background:repeating-linear-gradient(90deg,#fff7e3,#e9d2b8 5px,#fff 8px);border-radius:5px;box-shadow:inset 0 2px 6px #3217,0 0 0 4px var(--m)}
+.retro .dial{right:49px;top:153px;width:177px;height:177px;border-radius:50%;background:conic-gradient(from 20deg,var(--m),#fff,var(--m),#51382e,#fff,var(--m),#fff,var(--m));border:7px solid var(--e);outline:3px solid var(--m);display:grid;place-items:center;color:#332728;font:22px Arial}
+.retro .dial i{position:absolute;transform:rotate(calc(var(--i)*90deg)) translateY(-64px)}
+.retro .button{width:68px;height:68px;border-radius:50%;border:4px solid #fff8;display:grid;place-items:center;font:600 13px Arial;color:#442f28}
+.retro .rec{top:100px;right:183px;width:42px;height:42px}
+.retro .rec:after{content:'';width:17px;height:17px;border-radius:50%;background:#9c233e}
+.retro .holes{top:105px;right:64px;background:radial-gradient(circle,#312326 2px,transparent 3px) 0 0/12px 12px;width:60px;height:36px}
+.retro .play{right:75px;bottom:17px;width:40px;height:40px}
+.retro .menu{bottom:26px;right:156px;color:white;font:12px Arial;letter-spacing:2px}
+.retro .seal{position:absolute;right:50px;top:236px;width:180px;height:180px;border-radius:50%;background:var(--e);border:6px double var(--m);box-shadow:inset 0 0 14px #64302166,2px 6px 6px #32111830;transform:rotate(12deg);font:italic 29px/1 Georgia;padding-top:29px}
+.retro .seal b{font: bold 48px/1 Georgia;display:block}
+.retro .star{position:absolute;top:231px;left:66px;font:155px Georgia;transform:rotate(-17deg);color:var(--d);text-shadow:2px 4px 0 var(--m)}
+.retro .note{position:absolute;bottom:121px;left:58px;transform:rotate(-11deg);font:44px/.87 Allura}
+.retro .bow{position:absolute;right:22px;top:490px;width:240px;transform:rotate(14deg)}
+.retro .handle{position:absolute;bottom:28px;width:100%;font:italic 51px Georgia;letter-spacing:-2px}
+
+:root{--paper:#f6eee1;--wine:#451d23;--rule:1px solid #bf925566;background:#361d1a}
+body{background:#361d1a}
+#top,.cover-shell{background:repeating-linear-gradient(90deg,#f6eee1 0 20px,#e9dcc9 20px 40px);color:#361d1a}
+#top{margin:0;padding:0 4%;height:72px;border-color:#361d1a66}
+.cover-shell{overflow:hidden;container-type:inline-size}
+.retro{margin:auto;height:754px;background:none;zoom:min(1,calc(100cqw / 1200px))}
+.retro>*:not(.camera){margin-top:-66px}
+.retro .camera{top:234px}
+.retro .lcd{padding:0;overflow:hidden}
+.retro .lcd img{width:100%;height:100%;object-fit:cover;object-position:center 33%;display:block}
+.retro .handle{left:0}
+.retro .note{left:42px}
+.retro .menu{padding:0}
+.retro .dial i{pointer-events:none}
+.retro button:hover{filter:brightness(1.12)}
+.retro .button{padding:0}
+.band,#portfolio,#contato{background:#451d23}
+.feature small,.band i,.band em{color:#ebcaa4}
+.feature+.feature{border-top:var(--rule);padding-top:5vw}
+@media(max-width:720px){
+#top{height:60px}
+.cover-shell{background-size:24px 100%;background-image:linear-gradient(90deg,#f6eee1 50%,#e9dcc9 50%)}
+.retro{zoom:calc(100cqw / 810px);width:810px;height:876px}
+.retro .camera{left:63px;top:291px}
+.retro .quote{top:120px}
+.retro .quote em{font-size:64px;letter-spacing:-3px;max-width:670px;margin:16px auto}
+.retro .pin{left:231px;top:104px}
+.retro .star{top:96px;left:25px;font-size:90px}
+.retro .seal{top:748px;left:25px;transform:scale(.77) rotate(-9deg)}
+.retro .bow{top:745px;width:175px;right:12px}
+.retro .note{display:none}
+.retro .handle{bottom:76px}
+}
+@media(max-width:720px){#top{height:72px;padding-bottom:8px;background:repeating-linear-gradient(90deg,#f6eee1 0 12px,#e9dcc9 12px 24px)}}

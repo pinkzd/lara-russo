@@ -94,12 +94,12 @@ if('IntersectionObserver' in window && motion.matches){
  all('main h2,.photos,.strip,.spread>img,.contact-photo').forEach(el=>observer.observe(el));
 }
 const progressBar=one('#progress');
-const portrait=one('.portrait');
+
 function updateScroll(){
  const range=document.documentElement.scrollHeight-innerHeight;
  progressBar.style.transform='scaleX('+(range>0?scrollY/range:0)+')';
  indexButton.classList.toggle('visible',scrollY>innerHeight*.48);
- portrait.style.translate=motion.matches?'0 '+Math.min(26,scrollY*.06)+'px':'none';
+
 }
 window.addEventListener('scroll',updateScroll,{passive:true});
 window.addEventListener('resize',updateScroll);
