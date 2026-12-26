@@ -1,10 +1,7 @@
 
 .retro{position:relative;width:1200px;height:820px;overflow:hidden;background:repeating-linear-gradient(90deg,var(--a) 0 20px,var(--b) 20px 40px);color:var(--d);text-align:center;isolation:isolate}
 .retro:after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='155' height='155'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.79' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.19;mix-blend-mode:multiply;pointer-events:none}
-.retro .quote{position:absolute;top:95px;width:100%;font:48px/1 Allura}
 .retro em{display:block;font:bold italic 76px/1 Georgia;letter-spacing:-4px;margin-top:7px}
-.retro .quote b{position:relative;font-weight:400;display:inline-block;transform:rotate(-4deg);padding:4px 50px;background:var(--e);clip-path:polygon(1% 0,99% 2%,98% 18%,100% 30%,98% 52%,100% 70%,98% 83%,99% 100%,0 98%,2% 80%,0 62%,2% 45%,0 32%,2% 16%)}
-.retro .pin{position:absolute;left:426px;top:78px;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 30% 24%,white,var(--c) 40%,#33131b);box-shadow:4px 7px 5px #32131a50}
 .retro .camera{position:absolute;left:258px;top:300px;width:684px;height:399px;border-radius:40px 60px 56px 36px;background:linear-gradient(105deg,#fff6,transparent 24%,#0001 70%,#fff3 88%,#0002),radial-gradient(circle,#fff9 4px,transparent 5px) 0 0/34px 34px,var(--c);box-shadow:inset 0 4px 5px #fffe,inset 4px -7px 11px #25061463,inset -10px 0 12px #18000033,0 0 0 3px #fff9,0 0 0 5px #55333355,5px 17px 22px #301e234d;transform:rotate(-2deg)}
 .retro .camera>*{position:absolute}
 .retro .metal,.retro .dial,.retro .button{background:linear-gradient(110deg,#573f35,var(--m) 16%,#fff9eb 32%,var(--m) 48%,#795946 65%,#fff6da 81%,var(--m));box-shadow:0 2px 4px #240b0c99,inset 0 2px 3px white}
@@ -22,10 +19,6 @@
 .retro .holes{top:105px;right:64px;background:radial-gradient(circle,#312326 2px,transparent 3px) 0 0/12px 12px;width:60px;height:36px}
 .retro .play{right:75px;bottom:17px;width:40px;height:40px}
 .retro .menu{bottom:26px;right:156px;color:white;font:12px Arial;letter-spacing:2px}
-.retro .seal{position:absolute;right:50px;top:236px;width:180px;height:180px;border-radius:50%;background:var(--e);border:6px double var(--m);box-shadow:inset 0 0 14px #64302166,2px 6px 6px #32111830;transform:rotate(12deg);font:italic 29px/1 Georgia;padding-top:29px}
-.retro .seal b{font: bold 48px/1 Georgia;display:block}
-.retro .star{position:absolute;top:231px;left:66px;font:155px Georgia;transform:rotate(-17deg);color:var(--d);text-shadow:2px 4px 0 var(--m)}
-.retro .note{position:absolute;bottom:121px;left:58px;transform:rotate(-11deg);font:44px/.87 Allura}
 .retro .bow{position:absolute;right:22px;top:490px;width:240px;transform:rotate(14deg)}
 .retro .handle{position:absolute;bottom:28px;width:100%;font:italic 51px Georgia;letter-spacing:-2px}
 
@@ -40,7 +33,6 @@ body{background:#361d1a}
 .retro .lcd{padding:0;overflow:hidden}
 .retro .lcd img{width:100%;height:100%;object-fit:cover;object-position:center 33%;display:block}
 .retro .handle{left:0}
-.retro .note{left:42px}
 .retro .menu{padding:0}
 .retro .dial i{pointer-events:none}
 .retro button:hover{filter:brightness(1.12)}
@@ -53,13 +45,7 @@ body{background:#361d1a}
 .cover-shell{background-size:24px 100%;background-image:linear-gradient(90deg,#f6eee1 50%,#e9dcc9 50%)}
 .retro{zoom:calc(100cqw / 810px);width:810px;height:876px}
 .retro .camera{left:63px;top:291px}
-.retro .quote{top:120px}
-.retro .quote em{font-size:64px;letter-spacing:-3px;max-width:670px;margin:16px auto}
-.retro .pin{left:231px;top:104px}
-.retro .star{top:96px;left:25px;font-size:90px}
-.retro .seal{top:748px;left:25px;transform:scale(.77) rotate(-9deg)}
 .retro .bow{top:745px;width:175px;right:12px}
-.retro .note{display:none}
 .retro .handle{bottom:76px}
 }
 @media(max-width:720px){#top{height:72px;padding-bottom:8px;background:repeating-linear-gradient(90deg,#f6eee1 0 12px,#e9dcc9 12px 24px)}}
@@ -148,4 +134,70 @@ body>footer,#contents{color:var(--wine)}
  .photos .zoom{padding:4px}
  #sobre:before{top:28px}
  #contato form{min-width:0}
+}
+
+/* Capa e capítulos da mesma edição */
+:root{
+ --stripe:repeating-linear-gradient(90deg,#f6eee1 0 16px,#eee1ce 16px 32px);
+ --stationery:linear-gradient(#fff9eeed,#fff9eeed),var(--stripe);
+}
+body #top,body .cover-shell{background:var(--stripe);color:var(--wine)}
+.cover-shell .retro{height:600px;color:var(--wine)}
+.retro .intro{position:absolute;left:25px;top:101px;width:495px;margin:0;text-align:center}
+.intro small{font:600 14px Arial;letter-spacing:.22em;color:var(--bronze)}
+.intro h1{position:static;transform:none;text-transform:none;font:italic 161px/.88 Georgia;letter-spacing:-.08em;margin:28px 0 24px;padding-right:72px}
+.intro h1 i{font:132px/.72 Allura,cursive;letter-spacing:-.04em;margin:-14px auto 0 38%;color:var(--bronze);transform:rotate(-8deg)}
+.intro p{font:italic 23px/1.35 Georgia;margin:32px auto 24px;max-width:470px}
+.intro .cta{margin:0;font-size:14px}
+.retro .camera{left:528px;top:94px;transform:rotate(-4deg) scale(.86);background:linear-gradient(125deg,#ffffff17,transparent 60%,#ffffff14),radial-gradient(circle,#fff4 2px,transparent 3px) 0 0/26px 26px,var(--c)}
+.retro .bow{right:12px;top:114px;width:146px;pointer-events:none}
+.retro .handle{left:570px;width:600px;bottom:57px;font:42px Allura;letter-spacing:0;transform:rotate(-3deg)}
+.band{padding-block:12px}
+.band em{font:italic clamp(17px,2vw,32px) Georgia;text-transform:none;letter-spacing:0}
+#indice,#sobre,#ugc,#formatos,#servicos,#fotos{background:var(--stationery)}
+#indice,#fotos,#servicos{background:var(--stripe)}
+#indice div span,h2,#contents h2,.feature h3,#fotos h3,.reels h3{font-family:Georgia,serif;letter-spacing:-.055em}
+#indice div span{font-size:clamp(26px,4.6vw,86px)}
+#indice nav a{display:flex;flex-direction:column-reverse;gap:16px;padding:clamp(8px,1.2vw,24px);font:italic clamp(15px,2vw,34px) Georgia;text-transform:none;letter-spacing:-.035em}
+#indice nav a span{min-height:0}
+#indice nav img{margin:0}
+#indice nav a:first-child{rotate:-2deg}
+#indice nav a:last-child{rotate:2deg}
+#sobre>img,.contact-photo img{outline:none;border-radius:0;padding:1.2vw;rotate:-2deg}
+.contact-photo img{rotate:2deg}
+#sobre:before{top:5vw;left:13%;transform:translate(-50%,-36%) rotate(-15deg)}
+#portfolio,#contato{background:var(--stripe);color:var(--wine)}
+#portfolio h2,#contato h2,#portfolio h2 i,#portfolio .folio-number,#contato .folio-number,.social a,.feature small{color:var(--wine)}
+#portfolio{padding-inline:6%;background:var(--stationery)}
+#portfolio h2 i,.feature small,#contato small{color:var(--bronze)}
+.feature{position:relative;background:var(--stripe);padding:clamp(24px,4vw,68px);border:1px solid var(--gold);box-shadow:0 8px 20px #361d1a15}
+.feature:before,#contato form:before{content:"";position:absolute;top:0;right:4%;width:clamp(66px,8vw,120px);aspect-ratio:12/11;background:var(--bow);transform:translateY(-45%) rotate(9deg);pointer-events:none}
+.feature video,.frame{border:5px solid var(--wine);outline-color:var(--gold);border-radius:20px;box-shadow:0 6px 12px #451d2333}
+#portfolio .cta,#contato button:not([value=copy]),.intro .cta,#ugc .cta{background:var(--wine);color:var(--cream);border:1px solid var(--gold)}
+#portfolio .cta:hover,#contato button:hover,.intro .cta:hover,#ugc .cta:hover{background:var(--bronze);color:white}
+#portfolio .reels h3{border-color:var(--gold)}
+#contato form{position:relative}
+#servicos details{border-color:var(--gold)}
+body>footer{background:var(--wine);color:var(--cream)}
+@media(max-width:720px){
+ :root{--stripe:repeating-linear-gradient(90deg,#f6eee1 0 12px,#eee1ce 12px 24px)}
+ .cover-shell .retro{height:1170px}
+ .retro .intro{top:55px;left:0;width:100%}
+ .intro small{font-size:23px}
+ .intro h1{font-size:171px;margin:44px 0 0;padding:0}
+ .intro h1 i{display:inline-block;font-size:155px;margin:0 0 0 -38px;vertical-align:-42px}
+ .intro p{font-size:34px;max-width:750px;margin:36px auto}
+ .intro .cta{font-size:24px;padding:25px 46px;border-radius:70px}
+ .retro .camera{left:63px;top:609px;transform:rotate(-3deg) scale(.96)}
+ .retro .bow{top:610px;width:156px;right:9px}
+ .retro .handle{left:0;width:100%;bottom:32px;font-size:64px}
+ #indice nav{padding-top:28px}
+ #indice nav a{gap:8px;font-size:clamp(12px,3.2vw,18px);padding:4px 4px 10px}
+ #indice nav a span{line-height:1.15}
+ #indice div span{font-size:6.6vw}
+ #sobre:before{top:42px;left:18%}
+ #sobre>img,.contact-photo img{padding:10px}
+ #portfolio .feature{margin-top:54px;padding:32px 16px}
+ #portfolio .feature:before{right:0}
+ #contato form{margin-top:22px}
 }
